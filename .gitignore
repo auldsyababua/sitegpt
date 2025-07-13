@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+sitegpt_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Project specific
+data/
+!data/.gitkeep
+qdrant_data/
+logs/
+*.log
+sitegpt_usage.log
+
+# Environment variables
+.env
+.env.local
+
+# Model files
+*.bin
+*.gguf
+*.onnx
+models/
+
+# Vector database storage
+vector_store/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+scratch/
+
+# Chainlit
+.chainlit/
+__pycache__/
+.cache/*.local.toml
+.ruff.local.toml
+.black.local.toml
+pyproject.local.toml
+.coverage
+.pytest_cache/
+.hypothesis/
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+.vscode/settings.json
