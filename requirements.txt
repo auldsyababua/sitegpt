@@ -1,21 +1,21 @@
 # Core dependencies
 chainlit==1.0.506
 langchain==0.2.14
-langchain-community==0.2.12
+langchain-community==0.2.19
 
 # Vector database
 qdrant-client==1.10.1
 
 # Embeddings
 sentence-transformers==3.0.1
-transformers==4.44.2
+transformers==4.53.0
 
 # LLM integration
 ollama==0.3.3
 
 # Utilities
 numpy==1.26.4
-requests==2.32.3
+requests==2.32.4
 python-dotenv==1.0.1
 
 # Document processing
